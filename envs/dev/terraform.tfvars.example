@@ -1,0 +1,5 @@
+project          = "acme"
+domain_name      = "api.dev.example.com"
+hosted_zone_name = "example.com"
+github_repo      = "acme/platform"
+alarm_email      = "security@example.com"
